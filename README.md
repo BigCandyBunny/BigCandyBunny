@@ -33,6 +33,9 @@ corporate strategy in global automotive, and in systems engineering and industri
 | [wiki-engine](https://github.com/BigCandyBunny/wiki-engine) | Compiles a corpus of Markdown notes into a queryable knowledge wiki |
 | [newsletter](https://github.com/BigCandyBunny/newsletter) | A CLI that researches a topic and writes a citation-grounded newsletter issue |
 | [homepage-app](https://github.com/BigCandyBunny/homepage-app) | The source of justresults.no: Svelte 5, TypeScript and Vite, built for human readers and for visitors who arrive through LLM agents |
+| [aios](https://github.com/BigCandyBunny/aios) | My own agentic AI system: Gmail, Telegram and web chat, a knowledge store of 8,600+ categorized articles, daily briefings, a model router across cloud and local LLMs, and a read-only Proxmox inspector |
+| [claude-vm-standard](https://github.com/BigCandyBunny/claude-vm-standard) | One Claude Code baseline pushed to every VM with Ansible: hooks that enforce the rules, one quality gate for CI and pre-push, preflight and drift checks |
+| [proxmox-estate](https://github.com/BigCandyBunny/proxmox-estate) | My VM estate described in OpenTofu, adopted rather than rebuilt, with VMIDs that determine addresses |
 
 My client work and real-time trading systems are private.
 
